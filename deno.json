@@ -1,0 +1,25 @@
+{
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "build": "deno run -RWE --allow-run build.ts"
+  },
+  "imports": {
+    "@emotion/react": "npm:@emotion/react@^11.14.0",
+    "@emotion/styled": "npm:@emotion/styled@^11.14.1",
+    "@fontsource/roboto": "npm:@fontsource/roboto@^5.2.9",
+    "@mui/icons-material": "npm:@mui/icons-material@^7.3.7",
+    "@mui/material": "npm:@mui/material@^7.3.7",
+    "@types/chrome": "npm:@types/chrome@^0.1.36",
+    "@types/react": "npm:@types/react@^19.2.10",
+    "@types/react-dom": "npm:@types/react-dom@^19.2.3",
+    "dayjs": "npm:dayjs@^1.11.19",
+    "esbuild": "npm:esbuild@^0.27.2",
+    "react": "npm:react@^19.2.4",
+    "react-dom": "npm:react-dom@^19.2.4"
+  },
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "react",
+    "types": ["npm:@types/chrome"]
+  }
+}
